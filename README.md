@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/huzaifa-qaiser-3b2052203"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:huzaifaqaiser797@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=huzaifaqaiser797@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=HuzaifaQaiser&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS"/>
   <img src="https://img.shields.io/badge/Open%20To-Freelance%20%26%20Remote-2ea44f?style=for-the-badge"/>
 </p>
@@ -74,12 +74,12 @@ const huzaifa = {
 
 **Backend & Databases**
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,prisma,firebase,graphql&perline=10" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase,graphql&perline=10" />
 </p>
 
 **Cloud, DevOps & Tools**
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,vercel,netlify,docker,linux,git,github,postman,vscode,figma&perline=10" />
+  <img src="https://skillicons.dev/icons?i=aws,vercel,git,github,postman,vscode,figma&perline=10" />
 </p>
 
 **Languages**
@@ -143,40 +143,19 @@ const huzaifa = {
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| 🛡️ [Intrusion Detection System](https://github.com/HuzaifaQaiser/Intrusion-Detection-System-) | Network intrusion detection system | HTML · JS |
-| 🌦️ [Weather App](https://github.com/HuzaifaQaiser/Weather_App) | Real-time weather by city via a weather API | JavaScript · API |
-| 🍔 [Food App](https://github.com/HuzaifaQaiser/Food-App) | Food ordering / recipe UI | JavaScript |
-| 🔍 [Git User Search](https://github.com/HuzaifaQaiser/Git-User-Search) | Search GitHub profiles via the GitHub API | JavaScript · REST |
-| ⚖️ [BMI Calculator](https://github.com/HuzaifaQaiser/BMI-Calculator) | Health metric calculator with a clean UI | JavaScript |
-
----
-
 ### 📊 GitHub Analytics
 
+<!-- Stats cards hidden: the public github-readme-stats server is overloaded.
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=HuzaifaQaiser&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=tokyonight" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HuzaifaQaiser&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" />
 </p>
+-->
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=HuzaifaQaiser&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=HuzaifaQaiser&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-<!-- 🐍 Snake animation — works after adding .github/workflows/snake.yml (see setup notes) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HuzaifaQaiser/HuzaifaQaiser/output/github-snake-dark.svg" />
-    <img alt="snake animation" src="https://raw.githubusercontent.com/HuzaifaQaiser/HuzaifaQaiser/output/github-snake.svg" />
-  </picture>
-</p>
 
 ---
 
@@ -185,7 +164,7 @@ const huzaifa = {
 I help **startups, agencies & businesses** ship web apps faster and **automate the repetitive work** that slows them down.
 
 <p align="center">
-  <a href="mailto:huzaifaqaiser797@gmail.com"><img src="https://img.shields.io/badge/📩%20Start%20a%20Project-huzaifaqaiser797%40gmail.com-36BCF7?style=for-the-badge"/></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=huzaifaqaiser797@gmail.com&su=Project%20Inquiry"><img src="https://img.shields.io/badge/Start%20a%20Project-Email%20Me-36BCF7?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 <p align="center"><i>"Turning ideas into reality, and repetitive tasks into automated workflows." 💡</i></p>
